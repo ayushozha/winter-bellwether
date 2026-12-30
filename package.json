@@ -1,0 +1,17 @@
+{
+  "name": "winter-bellwether",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A personal planning agent that picks a high-impact slice of a GitHub backlog to fit the time available.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/bellwether/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/bellwether/engine.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py bellwether"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
